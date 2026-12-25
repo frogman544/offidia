@@ -49,7 +49,9 @@ body:not(.editing) .status.edit-only:is(.syncing,.working){display:flex!importan
 .editing .page-icon:hover{background:var(--hover)}
 /* 제목 위 단추 줄(아이콘 추가 · 커버 추가 · 댓글 추가 · 백링크): 머리(.page-head)에 마우스를 올렸을 때만.
    자리는 늘 지킨다(나타나도 제목이 움직이지 않게). 터치 화면처럼 올릴 수 없으면 늘 보인다. 움직임은 motion.css */
-.page-tools{height:28px;display:flex;align-items:center;gap:2px;margin-inline-start:-6px}
+.page-tools{height:28px;max-width:100%;display:flex;align-items:center;gap:2px;margin-inline-start:-6px;overflow-x:auto;overflow-y:hidden;scrollbar-width:thin}
+.page-tools::-webkit-scrollbar{height:4px}
+.page-tools button{flex:0 0 auto}
 .page-tools button{border:0;background:none;color:var(--faint);border-radius:4px;padding:2px 6px;cursor:pointer;font-size:14px;display:inline-flex;align-items:center;white-space:nowrap;opacity:0}
 .page-tools button:hover{background:var(--hover);color:var(--muted)}
 .page-tools .bl-ic{display:inline-flex;margin-inline-end:.45em}
